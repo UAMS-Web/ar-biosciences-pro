@@ -45,7 +45,7 @@ jobs:
       # scheduled or dispatched run mutates all of them, through `composer mutate`
       # (scripts/mutate.sh, which maps each file to the test file that covers it).
       mutate-paths: config lib page-templates functions.php XXXsingle.php
-      mutate-ignore-paths: config lib page-templates tests
+      mutate-ignore-paths: config lib page-templates functions.php XXXsingle.php tests
       floor-lint: true
       floor-lint-php: '8.2'
       # The theme has no lint script: parse every first-party PHP file under the floor version.
