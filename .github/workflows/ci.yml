@@ -55,6 +55,8 @@ jobs:
       pest-command: composer test:unit
       download-archive: true
       download-archive-command: node .claude/skills/download-archive-check/check-download-archive.mjs
+      # The repository is public: fail when a tracked file looks like a secret or personal data.
+      guard: true
 
   # The one check a ruleset requires from this workflow. Keep `needs:` naming the call.
   ci:

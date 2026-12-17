@@ -19,7 +19,7 @@ The test suite needs no WordPress and no database: it runs each file under Brain
 | `composer test:refactor` | Rector as a dry run |
 | `composer mutate` | Pest mutation testing, each first-party file under the test file that covers it (`scripts/mutate.sh`) |
 
-The same checks run in CI through the shared workflow in `UAMS-Web/uams-ci-workflows`, with PHP 8.2 syntax checking and a check of what the theme's download contains.
+The same checks run in CI through the shared workflow in `UAMS-Web/uams-ci-workflows`, with PHP 8.2 syntax checking, a check of what the theme's download contains, and a guard that fails when a tracked file looks like a secret or personal data (a `wp-config.php`, an `.sql` dump, a `.csv` or spreadsheet export, an `.env`, `.pem` or `.key` file).
 
 ## Making a change
 
