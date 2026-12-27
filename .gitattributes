@@ -1,3 +1,7 @@
+# Check every text file out with LF line endings on every system. Windows would otherwise turn them into CRLF,
+# and tests that compare text would fail there.
+* text=auto eol=lf
+
 # Keep the GitHub download to what the theme runs (keep-the-download-to-what-runs rule).
 # Every top-level entry is left out of the archive, dot-entries included, and each line
 # after the first two puts one runtime path back. A new runtime folder needs its own line.
